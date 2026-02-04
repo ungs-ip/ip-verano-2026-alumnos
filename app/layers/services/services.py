@@ -13,7 +13,9 @@ def getAllImages():
     Esta función debe obtener los datos desde transport, transformarlos en Cards usando 
     translator y retornar una lista de objetos Card.
     """
-    pass
+    personajes = transport.getAllImages()   # trae los datos crudos
+    cards = translator.toCards(personajes)   # transforma en cards
+    return cards
 
 def filterByCharacter(name):
     """
