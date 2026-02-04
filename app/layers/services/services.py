@@ -13,7 +13,10 @@ def getAllImages():
     Esta función debe obtener los datos desde transport, transformarlos en Cards usando 
     translator y retornar una lista de objetos Card.
     """
-    pass
+    personajes=transport.getAllImages()
+    jhdhsdjhjhdshhjdgit st
+    
+    return translator.transformCharacterListToCardList(personajes)
 
 def filterByCharacter(name):
     """
@@ -21,8 +24,7 @@ def filterByCharacter(name):
     
     Se debe filtrar los personajes cuyo nombre contenga el parámetro recibido. Retorna una lista de Cards filtradas.
     """
-    pass
-
+    return
 def filterByStatus(status_name):
     """
     Filtra las cards de personajes según su estado (Alive/Deceased).
