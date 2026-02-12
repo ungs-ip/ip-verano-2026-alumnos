@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # capa DAO de acceso/persistencia de datos.
 from app.models import Favourite
 
@@ -23,4 +24,31 @@ def getAllFavourites(user):
 def deleteFavourite(favId):
     favourite = Favourite.objects.get(id=favId)
     favourite.delete()
+=======
+# capa DAO de acceso/persistencia de datos.
+from app.models import Favourite
+
+def saveFavourite(fav):
+    fav = Favourite.objects.create(
+        name=fav.name,
+        gender=fav.gender,
+        status=fav.status,
+        occupation=fav.occupation,
+        phrases=fav.phrases,
+        age=fav.age,
+        image=fav.image,
+        user=fav.user
+    )
+    return fav
+
+def getAllFavourites(user):
+    """
+    Obtiene todos los favoritos de un usuario desde la base de datos.
+    """
+    pass
+
+def deleteFavourite(favId):
+    favourite = Favourite.objects.get(id=favId)
+    favourite.delete()
+>>>>>>> 7f0507b0001c5e72eb6004d9629b8e7b6dd71288
     return True
